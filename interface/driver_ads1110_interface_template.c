@@ -85,7 +85,7 @@ uint8_t ads1110_interface_iic_read_cmd(uint8_t addr, uint8_t *buf, uint16_t len)
  *            - 1 write failed
  * @note      none
  */
-uint8_t ads1110_interface_write_cmd(uint8_t addr, uint8_t *buf, uint16_t len)
+uint8_t ads1110_interface_iic_write_cmd(uint8_t addr, uint8_t *buf, uint16_t len)
 {
     return 0;
 }

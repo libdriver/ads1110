@@ -5,5 +5,5 @@ var group__ads1110__interface__driver =
     [ "ads1110_interface_iic_deinit", "group__ads1110__interface__driver.html#ga772b8534ddf00c12de810227fc342525", null ],
     [ "ads1110_interface_iic_init", "group__ads1110__interface__driver.html#ga582208e0725b0e9654f50d2048073d00", null ],
     [ "ads1110_interface_iic_read_cmd", "group__ads1110__interface__driver.html#ga51bac0618c22c8a55e230fde75417051", null ],
-    [ "ads1110_interface_write_cmd", "group__ads1110__interface__driver.html#gae5f36cb77aa3f08aa63592aab368357e", null ]
+    [ "ads1110_interface_iic_write_cmd", "group__ads1110__interface__driver.html#ga18e1e488d1a4a07094e8cb2c808518ca", null ]
 ];

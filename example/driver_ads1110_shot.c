@@ -55,7 +55,7 @@ uint8_t ads1110_shot_init(ads1110_address_t addr)
     DRIVER_ADS1110_LINK_IIC_INIT(&gs_handle, ads1110_interface_iic_init);
     DRIVER_ADS1110_LINK_IIC_DEINIT(&gs_handle, ads1110_interface_iic_deinit);
     DRIVER_ADS1110_LINK_IIC_READ_COMMAND(&gs_handle, ads1110_interface_iic_read_cmd);
-    DRIVER_ADS1110_LINK_IIC_WRITE_COMMAND(&gs_handle, ads1110_interface_write_cmd);
+    DRIVER_ADS1110_LINK_IIC_WRITE_COMMAND(&gs_handle, ads1110_interface_iic_write_cmd);
     DRIVER_ADS1110_LINK_DELAY_MS(&gs_handle, ads1110_interface_delay_ms);
     DRIVER_ADS1110_LINK_DEBUG_PRINT(&gs_handle, ads1110_interface_debug_print);
     
